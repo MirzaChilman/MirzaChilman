@@ -1,8 +1,6 @@
 # Software Engineer
 
-Senior software engineer based in Japan, with 8+ years of experience building web applications and interactive data visualizations.
-
-Currently at Rakuten, exploring applied AI and agentic systems.
+Senior software engineer with 8+ years of experience building web applications and interactive data visualizations.
 
 ### Core stack
 
